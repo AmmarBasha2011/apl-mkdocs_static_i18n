@@ -1,20 +1,20 @@
 {
-  "name": "mkdocs_static_i18n",
-  "package": "mkdocs-static-i18n",
-  "version": "1.0.0",
-  "title": "مكتبة mkdocs_static_i18n — مكتبة mkdocs_static_i18n للغة APL للغة APL",
-  "description": "مكتبة mkdocs_static_i18n للغة APL. كلمات عربية للغة APL تلف حزمة mkdocs_static_i18n.",
-  "entry": "mkdocs_static_i18n_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "mkdocs-static-i18n"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "mkdocs_static_i18n"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-mkdocs_static_i18n"
+ "name": "mkdocs_static_i18n",
+ "package": "mkdocs-static-i18n",
+ "version": "1.0.0",
+ "title": "مكتبة mkdocs_static_i18n للغة APL",
+ "description": "مكتبة mkdocs_static_i18n للغة APL. كلمات عربية للغة APL تلف حزمة mkdocs_static_i18n.",
+ "entry": "mkdocs_static_i18n_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "mkdocs-static-i18n"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "mkdocs_static_i18n"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-mkdocs_static_i18n"
 }
